@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/privacy" },
 };
 
-const LAST_UPDATED = "8 October 2026";
+const LAST_UPDATED = "2 December 2026";
 
 const SECTIONS: { heading: string; body: React.ReactNode }[] = [
   {
@@ -93,6 +93,26 @@ const SECTIONS: { heading: string; body: React.ReactNode }[] = [
     ),
   },
   {
+    heading: "How we use AI tools",
+    body: (
+      <>
+        <p>
+          We use AI tools, including agentic AI, across our business for
+          research, marketing and administration. This includes helping us
+          search for candidates, compare CVs with the requirements of a role
+          and draft messages. These tools may process personal information
+          such as your contact details, work history and CV.
+        </p>
+        <p>
+          A person at Lumiq makes every decision about who is shortlisted,
+          put forward to a client or not progressed. No decision of that
+          kind is made by software alone. We do not allow your personal
+          information to be used to train third party AI models.
+        </p>
+      </>
+    ),
+  },
+  {
     heading: "Who we share it with",
     body: (
       <>
@@ -139,8 +159,31 @@ const SECTIONS: { heading: string; body: React.ReactNode }[] = [
       <p>
         We store information in secure, access-controlled systems and take
         reasonable steps to protect it from misuse, loss and unauthorised
-        access. We keep it only for as long as we need it for the purposes
-        above or as required by law, and then delete or de-identify it.
+        access.
+      </p>
+    ),
+  },
+  {
+    heading: "How long we keep your information",
+    body: (
+      <p>
+        We review the candidate records we hold every 6 months. If we have
+        had no contact with you for 12 months, we delete or de-identify your
+        record, unless the law requires us to keep it longer. You can ask us
+        to delete your information at any time.
+      </p>
+    ),
+  },
+  {
+    heading: "Data breaches",
+    body: (
+      <p>
+        If we become aware of a data breach that is likely to result in
+        serious harm to you, we will tell you and the Office of the
+        Australian Information Commissioner as soon as practicable, in line
+        with the Notifiable Data Breaches scheme. Where the breach involves
+        information we shared with a client for a role, we will also tell
+        that client.
       </p>
     ),
   },
